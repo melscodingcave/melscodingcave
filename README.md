@@ -26,6 +26,7 @@ Outside of work, I’m learning new technologies and building small utilities th
 
 > 🚧 **Currently working on:**  
 > A voice-activated billiards **Shot Clock App** built in Flutter ⏱️🎱
+> A social media app for the billiards community built in Flutter 🎱👥
 
 ---
 
