@@ -33,7 +33,7 @@ Outside of work, I’m learning new technologies and building small utilities th
 ### 📫 Get in Touch
 - 💼 LinkedIn: https://linkedin.com/in/melaniebasso
 - 🧑‍💻 GitHub: https://github.com/melscodingcave
-- 🌐 Portfolio: https://melscodingcave.com *(coming soon)*
+- 🌐 Portfolio: https://melscodingcave.com
 
 ---
 
