@@ -1,41 +1,79 @@
-# 👋 Hi there, I'm Melanie!
+# 👋 Hi, I'm Melanie
 
-### 🧪 QA Engineer • 💻 Full-Stack Developer • 🎱 Billiards Fanatic
+### 🧪 Software Engineer • SDET • Full-Stack Developer • 🎱 Billiards Fanatic
 
-I build software that solves real problems — from QA automation tools to cross-platform apps written in Flutter, Python, and C#.  
-Outside of work, I’m learning new technologies and building small utilities that make life (and sometimes billiards practice) easier.
+9+ years building, testing, and automating software across healthcare, aerospace, and enterprise environments. I design systems end-to-end — from REST APIs and data pipelines to cross-platform mobile apps and BDD test suites.
 
----
-
-### 🛠 Tech & Tools I Work With
-- **Languages:** Python, C#, Dart, JavaScript, SQL
-- **Frameworks:** Flutter, Flask, ASP.NET, SpecFlow, PyTest
-- **Tools:** Docker, GitHub, Jira, Swagger, Clonezilla
-- **Specialities:** Test Automation, API Testing, Full-Stack Web Apps, Cross-Platform Mobile Apps
+Outside of work, I build billiards-themed portfolio projects that showcase what I can do across the full stack — because why use generic todo apps when you can use the sport you love?
 
 ---
 
-### 📌 Featured Projects
-| Project | Description | Tech |
-|--------|-------------|------|
-| 🔐 **Password Checker** | Checks passwords against breach databases securely | Python, HIBP API |
-| 📰 **pyWebScraper** | Filters top Hacker News stories by upvotes | Python, BeautifulSoup |
-| 🎨 **Arts & Crafts Site** | Semantically enhanced HTML/CSS design recreation | HTML, CSS |
-| 🃏 **Joke Interface** | Tkinter GUI that displays multilingual jokes | Python, Tkinter, PyJokes |
-| 📚 **BestofBooks** *(Internship Project)* | Full-stack bookstore inventory system | C#, SQL, HTML/CSS |
+### 🛠 Tech Stack
 
-> 🚧 **Currently working on:**  
-> A voice-activated billiards **Shot Clock App** built in Flutter ⏱️🎱
-> A social media app for the billiards community built in Flutter 🎱👥
+**Languages:**
+`Python` `C#/.NET` `TypeScript` `Dart` `SQL` `Bash`
+
+**Frontend:**
+`React` `Flutter` `Tailwind CSS` `Vite`
+
+**Backend & Data:**
+`ASP.NET Core` `Entity Framework` `SQLAlchemy` `Pandas` `Streamlit` `PostgreSQL` `SQLite`
+
+**Testing:**
+`Playwright` `SpecFlow` `Gherkin/BDD` `PyTest` `Vitest` `Flutter Widget Tests`
+
+**Tools & Platforms:**
+`Docker` `GitHub Actions` `Swagger/OpenAPI` `Jira` `VS Code` `Visual Studio`
+
+**AI Integration:**
+`Anthropic Claude API` `Prompt Engineering` `AI-Assisted Development`
 
 ---
 
-### 📫 Get in Touch
-- 💼 LinkedIn: https://linkedin.com/in/melaniebasso
-- 🧑‍💻 GitHub: https://github.com/melscodingcave
-- 🌐 Portfolio: https://melscodingcave.com
+### 🎱 Portfolio Projects
+
+All projects are billiards-themed — real domain knowledge driving real technical decisions.
+
+| Project | Description | Stack | Tests |
+|---|---|---|---|
+| 🏆 [league-api](https://github.com/melscodingcave/league-api) | REST API for billiards league management with handicap scoring validation | C#/.NET, EF Core, PostgreSQL, Docker | SpecFlow BDD |
+| 🧪 [break-and-verify](https://github.com/melscodingcave/break-and-verify) | BDD test suite for league-api — 32 passing Gherkin scenarios | C#, SpecFlow, NUnit | 32 scenarios |
+| 📊 [rack-stats](https://github.com/melscodingcave/rack-stats) | Tournament analytics pipeline with Streamlit dashboard | Python, SQLAlchemy, Pandas, Plotly | PyTest |
+| 🎯 [the-practice-log](https://github.com/melscodingcave/the-practice-log) | AI-powered billiards practice tracker with Claude coaching | React, TypeScript, Tailwind, Recharts | Vitest + Playwright |
+| 🔍 [cue-qa](https://github.com/melscodingcave/cue-qa) | Playwright E2E test suite for the-practice-log — 21 scenarios | Playwright, TypeScript | 21 scenarios |
+| 📱 [chalk-it-up](https://github.com/melscodingcave/chalk-it-up) | Flutter 9-Ball scorekeeper with AI trash talk generator | Flutter, Dart | Widget Tests |
+
+**95 automated tests across 5 frameworks in 4 languages.**
 
 ---
 
-### 🏓 Fun Fact
-I own my own pool table and sometimes mix software, cameras, and coding experiments into my practice routine — who says debugging can’t happen on the felt? 🎱
+### 🤖 How I Work With AI
+
+I use AI as a collaborator, not a ghostwriter. I define the problem, guide the output, push back when something's wrong, and own every decision.
+
+Every portfolio project includes an `AI-NOTES.md` documenting what AI suggested, what I changed, and why — because the difference between AI-assisted and AI-driven matters.
+
+---
+
+### 💼 Professional Background
+
+- **Pratt & Whitney** — Software Engineer (Quality, Automation & Systems) | 2024–Present
+- **Net Health** — Software Engineer (Quality & Automation) | 2016–2024
+- **B.S. Information Technology** — Purdue Global University
+
+Domain experience: Healthcare billing & claims, aerospace systems, revenue cycle management, regulated software environments.
+
+---
+
+### 📫 Get In Touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-melaniebasso-blue?style=flat&logo=linkedin)](https://linkedin.com/in/melaniebasso)
+[![Portfolio](https://img.shields.io/badge/Portfolio-melscodingcave.com-green?style=flat&logo=google-chrome)](https://melscodingcave.com)
+[![GitHub](https://img.shields.io/badge/GitHub-melscodingcave-black?style=flat&logo=github)](https://github.com/melscodingcave)
+
+---
+
+### 🎱 Fun Fact
+
+I own a 5' x 10' Diamond Pro-Am pool table with a perimeter light. 
+Sometimes the best debugging happens on the felt. 🎱
