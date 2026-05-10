@@ -36,12 +36,12 @@ All projects are billiards-themed — real domain knowledge driving real technic
 
 | Project | Description | Stack | Tests |
 |---|---|---|---|
-| 🏆 [league-api](https://github.com/melscodingcave/league-api) | REST API for billiards league management with handicap scoring validation | C#/.NET, EF Core, PostgreSQL, Docker | SpecFlow BDD |
-| 🧪 [break-and-verify](https://github.com/melscodingcave/break-and-verify) | BDD test suite for league-api — 32 passing Gherkin scenarios | C#, SpecFlow, NUnit | 32 scenarios |
-| 📊 [rack-stats](https://github.com/melscodingcave/rack-stats) | Tournament analytics pipeline with Streamlit dashboard | Python, SQLAlchemy, Pandas, Plotly | PyTest |
-| 🎯 [the-practice-log](https://github.com/melscodingcave/the-practice-log) | AI-powered billiards practice tracker with Claude coaching | React, TypeScript, Tailwind, Recharts | Vitest + Playwright |
-| 🔍 [cue-qa](https://github.com/melscodingcave/cue-qa) | Playwright E2E test suite for the-practice-log — 21 scenarios | Playwright, TypeScript | 21 scenarios |
-| 📱 [chalk-it-up](https://github.com/melscodingcave/chalk-it-up) | Flutter 9-Ball scorekeeper with AI trash talk generator | Flutter, Dart | Widget Tests |
+| 🏆 [League API](https://github.com/melscodingcave/league-api) | REST API for billiards league management with handicap scoring validation | C#/.NET, EF Core, PostgreSQL, Docker | SpecFlow BDD |
+| 🧪 [Break and Verify](https://github.com/melscodingcave/break-and-verify) | BDD test suite for league-api — 32 passing Gherkin scenarios | C#, SpecFlow, NUnit | 32 scenarios |
+| 📊 [Rack Stats](https://github.com/melscodingcave/rack-stats) | Tournament analytics pipeline with Streamlit dashboard | Python, SQLAlchemy, Pandas, Plotly | PyTest |
+| 🎯 [The Practice Log](https://github.com/melscodingcave/the-practice-log) | AI-powered billiards practice tracker with Claude coaching | React, TypeScript, Tailwind, Recharts | Vitest + Playwright |
+| 🔍 [Cue QA](https://github.com/melscodingcave/cue-qa) | Playwright E2E test suite for the-practice-log — 21 scenarios | Playwright, TypeScript | 21 scenarios |
+| 📱 [Chalk It Up](https://github.com/melscodingcave/chalk-it-up) | Flutter 9-Ball scorekeeper with AI trash talk generator | Flutter, Dart | Widget Tests |
 
 **95 automated tests across 5 frameworks in 4 languages.**
 
